@@ -1,0 +1,4 @@
+aiogram==3.24.0
+aiosqlite==0.22.1
+python-dotenv==1.2.1
+
